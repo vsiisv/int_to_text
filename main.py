@@ -16,8 +16,10 @@ def get_number():
         except ValueError:
             print("Необходимо ввести целое число. Попробуйте еще раз.")
 
+
 def convert_number_to_text(number):
     return NUMBERS[number]
+
 
 def main():
     number = get_number()
